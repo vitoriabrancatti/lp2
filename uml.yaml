@@ -1,0 +1,18 @@
+Pessoa (abstract)
+ ├─ id : Long
+ ├─ nome : String
+ ├─ cpf : String
+ ├─ email : String
+ └─ get/set...
+
+Aluno extends Pessoa
+ ├─ idade : int
+ └─ List<Treino> treinos
+
+Treino
+ ├─ id : Long
+ ├─ descricao : String
+ ├─ data : LocalDate
+ ├─ duracaoMinutos : int
+ ├─ nivel : String
+ └─ aluno : Aluno
